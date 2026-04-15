@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roblox Shirt Marketplace</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background: #ffffff;
+        color: #111;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: auto;
+        padding: 40px 20px;
+        text-align: center;
+      }
+
+      /* HERO */
+      .hero {
+        padding: 60px 20px;
+      }
+
+      .hero h1 {
+        font-size: 40px;
+        margin-bottom: 10px;
+      }
+
+      .hero p {
+        color: #666;
+        margin-bottom: 20px;
+      }
+
+      .btn {
+        background: #4f8cff;
+        color: white;
+        padding: 10px 18px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.3s;
+        margin-top: 10px;
+      }
+
+      .btn:hover {
+        transform: scale(1.05);
+      }
+
+      /* PRODUCTS */
+      .products {
+        margin-top: 40px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+      }
+
+      .card {
+        background: white;
+        border-radius: 16px;
+        padding: 16px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        transition: 0.3s;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+      }
+
+      .card img {
+        width: 100%;
+        border-radius: 12px;
+        margin-bottom: 10px;
+      }
+
+      .card h3 {
+        font-size: 16px;
+        margin-bottom: 5px;
+      }
+
+      .price {
+        color: #4f8cff;
+        font-weight: bold;
+      }
+
+      .tag {
+        display: inline-block;
+        margin-top: 8px;
+        font-size: 12px;
+        background: #eef3ff;
+        padding: 4px 8px;
+        border-radius: 8px;
+      }
+
+      @media (max-width: 600px) {
+        .hero h1 {
+          font-size: 28px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- HERO -->
+      <section class="hero">
+        <h1>Discover Cool Roblox Shirts</h1>
+        <p>Find your style and stand out in the game</p>
+        <button class="btn" onclick="scrollToProducts()">Shop Now</button>
+      </section>
+
+      <!-- PRODUCTS -->
+      <section id="products" class="products">
+        <div class="card">
+          <img src="dark_royal.png" alt="shirt" />
+          <h3>Dark Royal</h3>
+          <div class="price">5 Robux</div>
+          <div class="tag">Classic Shirt</div>
+          <button
+            class="btn"
+            onclick="
+              window.open(
+                'https://www.roblox.com/catalog/128193591139977/Royal-Quilted-Varsity-Jacket',
+                '_blank',
+              )
+            "
+          >
+            I want this
+          </button>
+        </div>
+
+        <div class="card">
+          <img src="gray_trouser.png" alt="trouser" />
+          <h3>Gray Trouser</h3>
+          <div class="price">5 Robux</div>
+          <div class="tag">Classic Pants</div>
+          <button
+            class="btn"
+            onclick="
+              window.open(
+                'https://www.roblox.com/catalog/129111514657337/A-gray-trousers',
+                '_blank',
+              )
+            "
+          >
+            I want this
+          </button>
+        </div>
+      </section>
+    </div>
+
+    <script>
+      function scrollToProducts() {
+        document
+          .getElementById("products")
+          .scrollIntoView({ behavior: "smooth" });
+      }
+    </script>
+  </body>
+</html>
